@@ -43,7 +43,7 @@ print(mix_fruits)
 for fruit in mix_fruits:
     print(fruit)
 
-for i in range(0, len(mix_fruits)):
+for i in range(len(mix_fruits)):
     print(mix_fruits[i])
 
 if "pineapple" in mix_fruits:
